@@ -24,4 +24,4 @@ In KiCAD:
 ```
 Preferences -> Component Libraries
 ```
-Then add `ESP8266.lib` to `Component library files` (top window), and ALSO add `kicad-ESP8266` folder to `User defined search path` - middle wondow
+Then add `ESP8266.lib` to `Component library files` (top window), and ALSO add `kicad-ESP8266` folder to `User defined search path` - middle window
